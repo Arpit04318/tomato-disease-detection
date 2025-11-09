@@ -19,7 +19,7 @@ st.markdown(
     """, unsafe_allow_html=True
 )
 
-st.image("https://i.imgur.com/4AiXzf8.jpeg", use_column_width=True)  # decorative banner (external)
+st.image("https://upload.wikimedia.org/wikipedia/commons/4/49/Tomato_leaf.jpg")  # decorative banner (external)
 
 st.title("🍅 Tomato Leaf Disease Detector")
 st.markdown("Upload a tomato leaf image and the model will predict its disease and show a short prevention tip.")
